@@ -16,6 +16,11 @@
     <link rel="stylesheet" href="{{ asset('assets/kaushal/css/home.css') }}"> --}}
     <link rel="stylesheet" href="/assets/kaushal/css/base.css">
 
+{{-- <link rel="stylesheet"
+      href="{{ asset('assets/kaushal/css/landing-motion.css') }}?v=2"> --}}
+<link rel="stylesheet"
+      href="/assets/kaushal/css/landing-motion.css?v=4">
+
 <link rel="stylesheet" href="/assets/kaushal/css/header.css">
 
 <link rel="stylesheet" href="/assets/kaushal/css/home.css">
@@ -183,7 +188,7 @@
             {{-- KRUNKO: Flavoured makhana for snack lovers and customers. --}}
             <article class="ka-products__card ka-products__card--flavoured">
                 <div class="ka-products__photo">
-                    <img src="{{ asset('assets\farm-project\images\demodemodemo.png') }}"
+                    <img src="{{ asset('assets\farm-project\images\dummydemo2.webp') }}"
                          alt="Flavoured roasted makhana in a wooden bowl"
                          width="855" height="675" loading="lazy" decoding="async">
                 </div>
@@ -477,5 +482,13 @@
     {{-- GLOBAL JS: loaded only once. Future small interactions go in this file. --}}
     <script src="{{ asset('assets/kaushal/js/landing.js') }}" defer></script>
 </body>
+
+{{-- <script defer
+        src="assets/kaushal/js/landing-motion.js">
+        // src="{{ asset('assets/kaushal/js/landing-motion.js') }}?v=2">
+</script> --}}
+<script defer
+        src="/assets/kaushal/js/landing-motion.js?v=4">
+</script>
 
 </html>

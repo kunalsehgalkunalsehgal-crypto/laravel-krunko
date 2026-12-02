@@ -1,0 +1,122 @@
+/*
+ * Kaushal Agro — Landing Motion v2
+ * Non-destructive animation layer. Loads AFTER home.css.
+ * Preserves existing sections, fonts, colors, sizes, hover states and layout.
+ * Scroll-reveal content stays visible if JS is disabled or unsupported.
+ */
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes ka-motion-rise {
+    from { opacity: 0; transform: translate3d(0, 18px, 0); }
+    to   { opacity: 1; transform: translate3d(0, 0, 0); }
+  }
+
+  @keyframes ka-motion-hero-photo {
+    from { opacity: .58; transform: scale(1.035); }
+    to   { opacity: 1; transform: scale(1); }
+  }
+
+  /* Hero sequence: no JS dependency, no moving layout or heavy effects. */
+  /* .ka-site .ka-hero__heading {
+    animation: ka-motion-rise 1000ms cubic-bezier(.22,.72,.2,1) 500ms both;
+  }
+  .ka-site .ka-hero__description {
+    animation: ka-motion-rise 1000ms cubic-bezier(.22,.72,.2,1) 500ms both;
+  }
+  .ka-site .ka-hero__actions {
+    animation: ka-motion-rise 1000ms cubic-bezier(.22,.72,.2,1) 500ms both;
+  }
+  .ka-site .ka-hero__highlights {
+    animation: ka-motion-rise 1000ms cubic-bezier(.22,.72,.2,1) 500ms both;
+  }
+  .ka-site .ka-hero__visual img {
+    animation: ka-motion-hero-photo 1000ms cubic-bezier(.22,.72,.2,1) 500ms both;
+    transform-origin: 65% 50%;
+  } */
+  .ka-site .ka-hero__heading {
+    animation: ka-motion-rise 680ms cubic-bezier(.22,.72,.2,1) 40ms both;
+  }
+  .ka-site .ka-hero__description {
+    animation: ka-motion-rise 680ms cubic-bezier(.22,.72,.2,1) 145ms both;
+  }
+  .ka-site .ka-hero__actions {
+    animation: ka-motion-rise 680ms cubic-bezier(.22,.72,.2,1) 235ms both;
+  }
+  .ka-site .ka-hero__highlights {
+    animation: ka-motion-rise 680ms cubic-bezier(.22,.72,.2,1) 315ms both;
+  }
+  .ka-site .ka-hero__visual img {
+    animation: ka-motion-hero-photo 920ms cubic-bezier(.22,.72,.2,1) 155ms both;
+    transform-origin: 65% 50%;
+  }
+
+  /* Only JS adds 'ka-motion-pending' to offscreen elements.
+     If JS is blocked, nothing is hidden, including SEO content. */
+  .ka-site .ka-motion-pending,
+  .ka-site .ka-motion-entering {
+    transition-property: opacity, transform;
+    /* transition-duration: 640ms, 720ms; */
+    transition-duration: 1500ms, 1800ms;
+    transition-timing-function: cubic-bezier(.22,.72,.2,1);
+    transition-delay: var(--ka-motion-delay, 2000ms);
+    /* transition-delay: var(--ka-motion-delay, 0ms); */
+  }
+  .ka-site .ka-motion-pending {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+  }
+  .ka-site .ka-motion-pending[data-ka-motion-direction="left"] {
+    transform: translate3d(-20px, 0, 0);
+  }
+  .ka-site .ka-motion-pending[data-ka-motion-direction="right"] {
+    transform: translate3d(20px, 0, 0);
+  }
+  .ka-site .ka-motion-entering {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 700px) and (prefers-reduced-motion: no-preference) {
+  .ka-site .ka-motion-pending,
+  .ka-site .ka-motion-pending[data-ka-motion-direction="left"],
+  .ka-site .ka-motion-pending[data-ka-motion-direction="right"] {
+    transform: translate3d(0, 12px, 0);
+  }
+  .ka-site .ka-hero__visual img {
+    transform-origin: 50% 50%;
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .ka-site .ka-products__link span,
+  .ka-site .ka-hero__button svg,
+  .ka-site .ka-about__button svg {
+    transition: transform 1000ms ease;
+    /* transition: transform 00ms ease; */
+  }
+  .ka-site .ka-products__link:hover span,
+  .ka-site .ka-hero__button:hover svg,
+  .ka-site .ka-about__button:hover svg {
+    transform: translateX(3px);
+  }
+}
+
+/* Accessibility and print safety: never leave content visually hidden. */
+@media print, (prefers-reduced-motion: reduce) {
+  .ka-site .ka-motion-pending,
+  .ka-site .ka-motion-entering {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .ka-site .ka-hero__heading,
+  .ka-site .ka-hero__description,
+  .ka-site .ka-hero__actions,
+  .ka-site .ka-hero__highlights,
+  .ka-site .ka-hero__visual img {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+}
