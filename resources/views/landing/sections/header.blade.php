@@ -18,12 +18,12 @@
         <a class="ka-brand" href="#top" aria-label="Kaushal Agro Industries home">
             {{-- Approved-style lotus icon. Text stays separate for sharp rendering. --}}
             <img class="ka-brand__logo"
-                 src="{{ asset('assets/kaushal-landing/images/logo.png') }}"
-                 alt="" width="48" height="48">
-            <span class="ka-brand__words">
+                 src="{{ asset('assets/kaushal-landing/images/kaushal-agro-logo.png') }}"
+                 alt="" width="80" height="80">
+            {{-- <span class="ka-brand__words">
                 <strong>KAUSHAL AGRO</strong>
                 <small>INDUSTRIES PRIVATE LIMITED</small>
-            </span>
+            </span> --}}
         </a>
 
         <nav class="ka-nav" id="ka-primary-nav" aria-label="Main navigation" data-ka-nav>

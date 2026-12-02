@@ -8,7 +8,7 @@
     <meta name="description" content="Explore THE FARM PROJECT products, view their front and back packaging, and send an enquiry for the product you need." />
     <title>THE FARM PROJECT Products for Businesses | Retailer Enquiry</title>
     <!-- Existing Farm Project design CSS -->
-    <link rel="stylesheet" href="{{ asset('assets/farm-project/css/retailer.css') }}?v=20261117">
+    <link rel="stylesheet" href="{{ asset('assets/farm-project/css/retailer.css') }}?v=20261202">
 
     <link rel="stylesheet" href="{{ asset('assets/farm-project/css/retailer-products.css') }}">
 
@@ -624,31 +624,254 @@
     #how-it-works .how-card h3 { font-size: 19px; }
 }
 
+
+/* THE FARM PROJECT - WHY BUYERS SECTION */
+
+#why-us.fp-buyer-why {
+    background: #ffffff;
+}
+
+#why-us.fp-buyer-why > .container {
+    overflow: visible;
+}
+
+/* Heading */
+
+#why-us .fp-buyer-why__head {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 310px);
+    align-items: end;
+    gap: 36px;
+    margin-bottom: 44px;
+}
+
+#why-us .fp-buyer-why__eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 17px;
+}
+
+#why-us .fp-buyer-why__eyebrow::before {
+    content: "✳";
+    color: #92a94b;
+    font-size: 19px;
+    line-height: 1;
+}
+
+#why-us .fp-buyer-why__title {
+    margin: 0;
+    font-family: var(--heading);
+    font-weight: 900;
+    font-size: clamp(37px, 4.65vw, 62px);
+    letter-spacing: -.055em;
+    line-height: 1.07;
+    color: var(--black);
+}
+
+#why-us .fp-buyer-why__title em {
+    font-style: normal;
+    color: var(--green);
+}
+
+#why-us .fp-buyer-why__intro {
+    margin: 0 0 3px;
+    padding-left: 17px;
+    /* border-left: 3px solid var(--yellow); */
+    font: 400 15px/1.7 var(--body);
+    color: #505749;
+}
+
+/* Three columns */
+
+#why-us .fp-buyer-why__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 29px;
+}
+
+#why-us .fp-buyer-why__item {
+    min-width: 0;
+    padding-top: 18px;
+    border-top: 2px solid var(--black);
+}
+
+#why-us .fp-buyer-why__index {
+    display: block;
+    color: var(--green);
+    font: 900 12px/1.4 var(--body);
+    letter-spacing: .09em;
+}
+
+/* Icons */
+
+#why-us .fp-buyer-why__icon {
+    display: grid;
+    place-items: center;
+    width: 66px;
+    height: 66px;
+    margin: 20px 0 17px;
+    border-radius: 50%;
+    background: #e4edd4;
+    color: var(--green-dark);
+}
+
+#why-us .fp-buyer-why__item:nth-child(2)
+.fp-buyer-why__icon {
+    background: #fff0a5;
+}
+
+#why-us .fp-buyer-why__item:nth-child(3)
+.fp-buyer-why__icon {
+    background: #ffded5;
+}
+
+#why-us .fp-buyer-why__icon svg {
+    display: block;
+    width: 29px;
+    height: 29px;
+}
+
+/* Text */
+
+#why-us .fp-buyer-why__item h3 {
+    margin: 0 0 10px;
+    font-family: var(--heading);
+    font-size: clamp(22px, 2.5vw, 27px);
+    line-height: 1.14;
+    letter-spacing: -.045em;
+    font-weight: 850;
+    color: var(--black);
+}
+
+#why-us .fp-buyer-why__item p {
+    margin: 0;
+    max-width: 330px;
+    color: #60695a;
+    font: 400 14px/1.65 var(--body);
+}
+
+/* Bottom enquiry link */
+
+#why-us .fp-buyer-why__footer {
+    border-top: 1px solid var(--line);
+    margin-top: 36px;
+    padding-top: 19px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px 22px;
+}
+
+#why-us .fp-buyer-why__footer > span {
+    color: #60704d;
+    font: 900 11px/1.5 var(--body);
+    letter-spacing: .11em;
+}
+
+#why-us .fp-buyer-why__footer a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--green);
+    font: 900 14px/1.5 var(--body);
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+#why-us .fp-buyer-why__footer a:hover {
+    color: var(--black);
+}
+
+/* Tablet */
+
+@media (max-width: 800px) {
+    #why-us .fp-buyer-why__head {
+        grid-template-columns: 1fr;
+        gap: 17px;
+        margin-bottom: 33px;
+    }
+
+    #why-us .fp-buyer-why__intro {
+        max-width: 600px;
+    }
+
+    #why-us .fp-buyer-why__grid {
+        gap: 20px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    #why-us .fp-buyer-why__title {
+        font-size: clamp(35px, 9vw, 45px);
+    }
+
+    #why-us .fp-buyer-why__eyebrow {
+        font-size: 10px;
+        margin-bottom: 12px;
+    }
+
+    #why-us .fp-buyer-why__intro {
+        font-size: 14px;
+    }
+
+    #why-us .fp-buyer-why__grid {
+        grid-template-columns: 1fr;
+        gap: 23px;
+    }
+
+    #why-us .fp-buyer-why__item {
+        display: grid;
+        grid-template-columns: 53px minmax(0, 1fr);
+        grid-template-areas:
+            "index index"
+            "icon title"
+            "icon copy";
+        gap: 5px 16px;
+        padding-top: 16px;
+    }
+
+    #why-us .fp-buyer-why__index {
+        grid-area: index;
+    }
+
+    #why-us .fp-buyer-why__icon {
+        grid-area: icon;
+        width: 53px;
+        height: 53px;
+        margin: 9px 0 0;
+    }
+
+    #why-us .fp-buyer-why__icon svg {
+        width: 25px;
+        height: 25px;
+    }
+
+    #why-us .fp-buyer-why__item h3 {
+        grid-area: title;
+        margin: 6px 0 0;
+        font-size: 22px;
+    }
+
+    #why-us .fp-buyer-why__item p {
+        grid-area: copy;
+        font-size: 13px;
+    }
+
+    #why-us .fp-buyer-why__footer {
+        margin-top: 28px;
+        align-items: flex-start;
+    }
+}
+
     </style>
 </head>
 
 <body class="retailer-page">
-    <a class="skip-link" href="#main-content">Skip to content</a>
-    <div class="announce-bar">✳ THREE PRODUCTS. PLENTY OF POSSIBILITIES. ✳ LET’S TALK BUSINESS ENQUIRIES.</div>
-
-    <header class="site-header">
-        <div class="container header-row">
-            <!-- <a class="brand-logo" href="{{ url('/') }}" aria-label="The Farm Project, back to Kaushal Agro"><img src="{{ asset('assets/farm-project/images/black-logo.png') }}" alt="KRUNKO" /></a> -->
-            <a class="brand-logo" href="{{ url('/') }}" aria-label="The Farm Project, back to Kaushal Agro">
-                <img src="{{ asset('assets/farm-project/images/black-logo.png') }}" alt="The Farm Project" width="1254" height="1254" />
-            </a>
-            <nav class="retail-nav" id="retail-nav" aria-label="Retailer page navigation">
-                <a href="#why-us">Why THE FARM PROJECT</a>
-                <a href="#our-process">Our Process</a>
-                <a href="#plain-makhana">Our Products</a>
-                <a href="#how-it-works">How it works</a>
-            </nav>
-            <div class="header-controls">
-                <a class="nav-cta" href="#enquiry">Send an enquiry ↗</a>
-                <button class="mobile-nav-toggle" type="button" aria-controls="retail-nav" aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button>
-            </div>
-        </div>
-    </header>
+    @include('farm-project.partials.header')
 
     <main id="main-content">
         <!-- HERO: existing markup and visual styles preserved -->
@@ -693,7 +916,7 @@
             </div>
         </section>
 
-        <section class="benefit-section section-space" id="why-us">
+        {{-- <section class="benefit-section section-space" id="why-us">
             <div class="container">
                 <div class="section-head flex-head">
                     <div>
@@ -718,7 +941,121 @@
                     </article>
                 </div>
             </div>
-        </section>
+        </section> --}}
+
+
+<section class="section-space fp-buyer-why" id="why-us"
+         aria-labelledby="fp-buyer-why-title">
+    <div class="container">
+
+        <header class="fp-buyer-why__head">
+            <div>
+                <p class="section-kicker fp-buyer-why__eyebrow">
+                    WHY BUYERS ASK ABOUT THE FARM PROJECT
+                </p>
+
+                <h2 class="fp-buyer-why__title" id="fp-buyer-why-title">
+                    Makhana products.<br>
+                    <em>A clear business conversation.</em>
+                </h2>
+            </div>
+
+            <p class="fp-buyer-why__intro">
+                From your first enquiry to supply questions,
+                we keep the focus on your selected product
+                and the details your business needs.
+            </p>
+        </header>
+
+        <div class="fp-buyer-why__grid">
+
+            <article class="fp-buyer-why__item">
+                <span class="fp-buyer-why__index">
+                    01 / PRODUCT CHOICE
+                </span>
+
+                <div class="fp-buyer-why__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.9"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
+                        <path d="M3 8 12 3l9 5v9l-9 5-9-5V8Z"/>
+                        <path d="m3 8 9 5 9-5M12 13v9"/>
+                    </svg>
+                </div>
+
+                <h3>Three products.<br>Clear focus.</h3>
+
+                <p>
+                    Explore each product and enquire for
+                    the one that suits your business.
+                </p>
+            </article>
+
+            <article class="fp-buyer-why__item">
+                <span class="fp-buyer-why__index">
+                    02 / PRODUCT DETAILS
+                </span>
+
+                <div class="fp-buyer-why__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.9"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
+                        <rect x="5" y="4" width="14" height="17" rx="2"/>
+                        <path d="M9 4V2h6v2M8 10l1.4 1.4L12 8.8M14 10h2M8 16l1.4 1.4L12 14.8M14 16h2"/>
+                    </svg>
+                </div>
+
+                <h3>Know the details.</h3>
+
+                <p>
+                    Ask about the product, quantities,
+                    packaging and pricing before planning
+                    an order.
+                </p>
+            </article>
+
+            <article class="fp-buyer-why__item">
+                <span class="fp-buyer-why__index">
+                    03 / BUSINESS ENQUIRY
+                </span>
+
+                <div class="fp-buyer-why__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.9"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
+                        <path d="M20 11a8 8 0 0 1-8 8 9 9 0 0 1-4-.9L3 20l1.9-5A8 8 0 1 1 20 11Z"/>
+                        <path d="M8 11h.01M12 11h.01M16 11h.01"
+                              stroke-width="3"/>
+                    </svg>
+                </div>
+
+                <h3>Enquire with ease.</h3>
+
+                <p>
+                    Share your city, business type and
+                    quantity requirement for your
+                    chosen product.
+                </p>
+            </article>
+
+        </div>
+
+        <div class="fp-buyer-why__footer">
+            <span>✳ THREE PRODUCTS. ONE CLEAR ENQUIRY.</span>
+
+            <a href="#enquiry">
+                Discuss your requirement
+                <span aria-hidden="true">↗</span>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
 
         <!-- THE FARM PROJECT | OUR PROCESS | 10-step visual flow -->
         <section class="fp-flow section-space" id="our-process" aria-labelledby="fp-flow-title">
@@ -1495,19 +1832,6 @@
         </section>
     </main>
 
-    <footer class="retailer-footer">
-        <div class="container footer-upper">
-            <div><a class="footer-logo" href="{{ url('/') }}"><img src="{{ asset('assets/farm-project/images/white-logo.png') }}" alt="THE FARM PROJECT" /></a>
-                <p>THREE PRODUCTS. CLEAR BUSINESS ENQUIRIES.<br />A brand by Kaushal Agro Industries.</p>
-            </div>
-            <div class="footer-right">
-                <div><strong>EXPLORE</strong><a href="#why-us">Why THE FARM PROJECT</a><a href="#plain-makhana">Our
-                        Products</a><a href="#enquiry">Retailer enquiry</a></div>
-                <div><strong>GET IN TOUCH</strong><a href="mailto:info@thefarmproject.co.in">info@thefarmproject.co.in</a><a href="{{ url('/') }}">Back to Kaushal Agro ↗</a></div>
-            </div>
-        </div>
-        <div class="container footer-lower"><span>© <span id="copyright-year">2026</span> THE FARM PROJECT · A brand
-                by Kaushal Agro Industries</span><span>THREE PRODUCTS. ONE ENQUIRY. ✳</span></div>
-    </footer>
+    @include('farm-project.partials.footer')
 </body>
 </html>

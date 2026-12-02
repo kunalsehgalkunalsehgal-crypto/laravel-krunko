@@ -654,7 +654,7 @@
 
 
         {{-- BOTTOM BRAND SIGNATURE --}}
-        <div class="kl-signature">
+        {{-- <div class="kl-signature">
 
             <div class="kl-leaf-row" aria-hidden="true">
 
@@ -692,14 +692,82 @@
                 From Soil To Soul.
             </em>
 
-        </div>
+        </div> --}}
+        <div class="kl-signature">
+
+    <div class="kl-leaf-row">
+
+        <span aria-hidden="true"></span>
+
+        <a href="{{ url('/') }}"
+           class="kl-kaushal-logo"
+           aria-label="Visit Kaushal Agro Industries">
+
+            <img
+                src="{{ asset('assets/kaushal-landing/images/kaushal-agro-logo.png') }}"
+                alt="Kaushal Agro Industries"
+                width="500"
+                height="500"
+                loading="lazy"
+                decoding="async">
+        </a>
+
+        <span aria-hidden="true"></span>
+
+    </div>
+
+    <em class="kl-tagline">
+        From Soil To Soul.
+    </em>
+
+</div>
 
     </div>
 
 </section>
     </main>
     @include('krunko.partials.footer')
-    
+    <style>
+/* KAUSHAL AGRO LOGO - FARM PROJECT STORY */
+
+.fp-story .kl-kaushal-logo {
+    position: relative;
+    display: block;
+    width: 220px;
+    height: 200px;
+    flex: 0 0 220px;
+    overflow: hidden;
+}
+
+.fp-story .kl-kaushal-logo img {
+    position: absolute;
+    display: block;
+    width:200px;
+    max-width: none;
+    height: 200px;
+    /* top: -60px;
+    left: -68px; */
+    object-fit: contain;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .fp-story .kl-kaushal-logo {
+        width: 170px;
+        height: 154px;
+        flex-basis: 170px;
+    }
+
+    .fp-story .kl-kaushal-logo img {
+        width: 180px;
+        height: 180px;
+        /* top: -46px;
+        left: -52px; */
+    }
+
+}
+</style>
 <script src="/assets/krunko/js/enquiry-cart.js" defer></script>
 <script src="{{ asset('krunko/js/enquiry-cart.js') }}" defer></script>
 </body>

@@ -497,7 +497,8 @@ textarea:focus-visible {
   white-space: nowrap;
   transition: color 0.2s;
 }
-.retail-nav a:hover {
+.retail-nav a:hover,
+.retail-nav a[aria-current="page"] {
   color: var(--green);
 }
 .header-controls {

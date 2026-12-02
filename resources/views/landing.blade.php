@@ -6,6 +6,7 @@
     <meta name="theme-color" content="#183d2c">
     <meta name="description" content="Kaushal Agro Industries Private Limited | Makhana processing in Purnia, Bihar.">
     <title>Kaushal Agro Industries | Premium Makhana from Bihar</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
     {{-- GLOBAL CSS: only once. All future sections reuse these variables and utilities. --}}
     <link rel="preconnect" href="https://fonts.googleapis.com">

@@ -12,6 +12,32 @@ Route::get('/', function () {
 });
 Route::view('/the-farm-project', 'retailer')->name('retailer');
 
+/* THE FARM PROJECT - ABOUT US */
+
+Route::view(
+    '/the-farm-project/about-us',
+    'farm-project-about'
+)->name('farm.about');
+
+/* THE FARM PROJECT - OUR STORY */
+
+Route::view(
+    '/the-farm-project/our-story',
+    'farm-project-our-story'
+)->name('farm.story');
+
+/* THE FARM PROJECT CONTACT PAGE */
+
+Route::view('/the-farm-project/contact', 'farm-project-contact')
+    ->name('farm.contact');
+
+Route::post(
+    '/the-farm-project/contact',
+    [\App\Http\Controllers\FarmProjectContactController::class, 'send']
+)
+->middleware('throttle:5,1')
+->name('farm.contact.send');
+
 Route::view('/krunkoo', 'krunko.customer')->name('krunko.customer');
 
 Route::view('/krunko/ourstory', 'krunko.our-story')

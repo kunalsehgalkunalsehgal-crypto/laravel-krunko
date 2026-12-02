@@ -252,11 +252,11 @@
 
                     <div class="ksp-people-photos">
                         <div class="ksp-photo-card ksp-team-photo">
-                            <img src="{{ asset('krunko/our-story/images/our-people-team.PNG') }}" alt="Food production team working at a manufacturing facility" loading="lazy">
+                            <img src="{{ asset('krunko/our-story/images/our-people-team.png') }}" alt="Food production team working at a manufacturing facility" loading="lazy">
                         </div>
 
                         <div class="ksp-photo-card ksp-processing-photo">
-                            <img src="{{ asset('krunko/our-story/images/our-people-processin.PNG') }}" alt="Popped makhana moving through a food processing line" loading="lazy">
+                            <img src="{{ asset('krunko/our-story/images/our-people-processing.png') }}" alt="Popped makhana moving through a food processing line" loading="lazy">
                         </div>
                     </div>
                 </div>
