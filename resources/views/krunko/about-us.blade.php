@@ -213,7 +213,7 @@
                 {{-- SECTION 04: WHY KRUNKO --}}
                 <div class="ksp-why-grid" id="why-krunko">
                     <div class="ksp-why-image">
-                        <img src="{{ asset('krunko/our-story/images/why-krunko-mascot.png') }}" alt="KRUNKO mascot holding a flavoured makhana jar" loading="lazy">
+                        <img src="{{ asset('krunko/our-story/images/aboutpic.webp') }}" alt="KRUNKO mascot holding a flavoured makhana jar" loading="lazy">
                     </div>
 
                     <div class="ksp-why-copy">
@@ -256,7 +256,7 @@
                         </div>
 
                         <div class="ksp-photo-card ksp-processing-photo">
-                            <img src="{{ asset('krunko/our-story/images/our-people-processing.png') }}" alt="Popped makhana moving through a food processing line" loading="lazy">
+                            <img src="{{ asset('krunko/our-story/images/our-people-processin.png') }}" alt="Popped makhana moving through a food processing line" loading="lazy">
                         </div>
                     </div>
                 </div>

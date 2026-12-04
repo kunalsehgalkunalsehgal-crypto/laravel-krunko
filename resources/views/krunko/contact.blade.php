@@ -35,7 +35,7 @@
                 </div>
                 <div class="kc-hero__art">
                     <span class="kc-hero__sun" aria-hidden="true"></span>
-                    <img src="{{ asset('krunko/assets/demo 4.webp') }}" alt="KRUNKO's cheerful makhana mascot" width="600" height="600" fetchpriority="high">
+                    <img src="{{ asset('krunko/assets/mascot.webp') }}" alt="KRUNKO's cheerful makhana mascot" width="600" height="600" fetchpriority="high">
                     <span class="kc-hero__sticker">SAY<br>HELLO!</span>
                     <span class="kc-spark kc-spark--one" aria-hidden="true">✳</span>
                     <span class="kc-spark kc-spark--two" aria-hidden="true">✦</span>
@@ -150,7 +150,7 @@
                     <p>Explore the flavours you love and send us an enquiry from your cart.</p>
                     <a href="{{ url('/krunko/shop') }}" class="kc-btn kc-btn--yellow">Explore Our Shop <span aria-hidden="true">↗</span></a>
                 </div>
-                <img src="{{ asset('krunko/assets/demo 2.webp') }}" alt="Friendly KRUNKO mascot with makhana" loading="lazy" decoding="async">
+                <img src="{{ asset('krunko/assets/mascot1.webp') }}" alt="Friendly KRUNKO mascot with makhana" loading="lazy" decoding="async">
             </div>
         </section>
     </main>

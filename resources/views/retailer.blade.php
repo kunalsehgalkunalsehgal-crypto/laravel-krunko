@@ -901,7 +901,7 @@
                preload="metadata"
                poster="{{ asset('assets/farm-project/videos/mascot-video-poster.webp') }}"
                aria-label="The Farm Project mascot showing a makhana packet">
-            <source src="{{ asset('assets/farm-project/videos/home-video-2.mp4') }}" type="video/mp4">
+            <source src="{{ asset('assets/farm-project/videos/home-video-3.mp4') }}" type="video/mp4">
             Your browser does not support video.
         </video>
         <span class="fp-hero-video-tag">MEET THE FARM PROJECT ✳</span>
